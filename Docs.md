@@ -20,9 +20,16 @@ Expected JSON:
 
 ```
 
-"event:new:receiver"
-	//EVENT_RECEIVER_ON_OK = "event:receiver:on:ok"
-	EVENT_RECEIVER_OFF = "event:receiver:off"
-	EVENT_SENDER_ON = "event:sender:on"
+"event:new:receiver"   //send server to sender to notify that there is new receiver
+Expected JSON:
+{"user_id":"some_string_user_id","currency_id":0,"amount":123456567,"user_code":"123456"}
+!!!! USER_CODE is the STRING !!!!
+```
+
+```
+"event:sender:on"  //send client to the server for become an sender
+Expected JSON:
+{"user_code":"123456","user_id":"some_user_id"}
+
 ```
 
