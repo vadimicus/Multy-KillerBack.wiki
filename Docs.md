@@ -32,4 +32,14 @@ Expected JSON:
 {"user_code":"123456","user_id":"some_user_id"}
 
 ```
+```
+"event:pay"   //sender emit this event when found the receiver and make payment
+Expected JSON:
+{"from_id":"sender_id","to_id":"receiver_id","currency_id":"0","amount":"1233456778"}
+```
 
+```
+"event:payment:send"   //receiver should listen this event for process payment from sender
+Expected JSON:
+{"from_id":"sender_id","to_id":"receiver_id","currency_id":"0","amount":"1233456778"}
+```
